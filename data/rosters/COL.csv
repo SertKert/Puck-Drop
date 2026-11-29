@@ -1,6 +1,5 @@
 id,firstName,lastName,fullName,sweaterNumber,positionCode,shootsCatches,heightInInches,weightInPounds,birthDate,birthCountry,headshot
 8481550,Adam,Beckman,Adam Beckman,34,L,L,74,192,2001-05-10,CAN,https://assets.nhle.com/mugs/nhl/20262027/COL/8481550.png
-8484149,Gavin,Brindley,Gavin Brindley,54,C,R,68,173,2004-10-05,USA,https://assets.nhle.com/mugs/nhl/20262027/COL/8484149.png
 8486171,T.J.,Hughes,T.J. Hughes,13,R,R,72,185,2001-11-09,CAN,https://assets.nhle.com/mugs/nhl/20262027/COL/8486171.png
 8475172,Nazem,Kadri,Nazem Kadri,91,C,L,72,185,1990-10-06,CAN,https://assets.nhle.com/mugs/nhl/20262027/COL/8475172.png
 8480448,Parker,Kelly,Parker Kelly,17,C,L,73,185,1999-05-14,CAN,https://assets.nhle.com/mugs/nhl/20262027/COL/8480448.png
@@ -24,5 +23,4 @@ id,firstName,lastName,fullName,sweaterNumber,positionCode,shootsCatches,heightIn
 8476422,Mike,Reilly,Mike Reilly,5,D,L,74,191,1993-07-13,USA,https://assets.nhle.com/mugs/nhl/20262027/COL/8476422.png
 8478038,Devon,Toews,Devon Toews,7,D,L,73,191,1994-02-21,CAN,https://assets.nhle.com/mugs/nhl/20262027/COL/8478038.png
 8478406,Mackenzie,Blackwood,Mackenzie Blackwood,39,G,L,76,225,1996-12-09,CAN,https://assets.nhle.com/mugs/nhl/20262027/COL/8478406.png
-8481529,Trent,Miner,Trent Miner,50,G,L,73,185,2001-02-05,CAN,https://assets.nhle.com/mugs/nhl/20262027/COL/8481529.png
 8475809,Scott,Wedgewood,Scott Wedgewood,41,G,L,74,201,1992-08-14,CAN,https://assets.nhle.com/mugs/nhl/20262027/COL/8475809.png
