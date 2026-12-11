@@ -1,6 +1,5 @@
 id,firstName,lastName,fullName,sweaterNumber,positionCode,shootsCatches,heightInInches,weightInPounds,birthDate,birthCountry,headshot
 8485594,Yegor,Borikov,Yegor Borikov,65,R,L,73,187,2005-08-28,BLR,https://assets.nhle.com/mugs/nhl/20262027/UTA/8485594.png
-8484388,Daniil,But,Daniil But,50,L,R,77,203,2005-02-15,RUS,https://assets.nhle.com/mugs/nhl/20262027/UTA/8484388.png
 8479619,Michael,Carcone,Michael Carcone,53,L,L,69,182,1996-05-19,CAN,https://assets.nhle.com/mugs/nhl/20262027/UTA/8479619.png
 8483431,Logan,Cooley,Logan Cooley,92,C,L,72,191,2004-05-04,USA,https://assets.nhle.com/mugs/nhl/20262027/UTA/8483431.png
 8478474,Lawson,Crouse,Lawson Crouse,67,L,L,76,214,1997-06-23,CAN,https://assets.nhle.com/mugs/nhl/20262027/UTA/8478474.png
@@ -15,7 +14,6 @@ id,firstName,lastName,fullName,sweaterNumber,positionCode,shootsCatches,heightIn
 8476389,Vincent,Trocheck,Vincent Trocheck,16,C,R,71,187,1993-07-11,USA,https://assets.nhle.com/mugs/nhl/20262027/UTA/8476389.png
 8479977,Kailer,Yamamoto,Kailer Yamamoto,56,R,R,69,178,1998-09-29,USA,https://assets.nhle.com/mugs/nhl/20262027/UTA/8479977.png
 8480084,Nick,DeSimone,Nick DeSimone,57,D,R,74,194,1994-11-21,USA,https://assets.nhle.com/mugs/nhl/20262027/UTA/8480084.png
-8483436,Artem,Duda,Artem Duda,84,D,L,73,187,2004-04-08,RUS,https://assets.nhle.com/mugs/nhl/20262027/UTA/8483436.png
 8481708,Zac,Jones,Zac Jones,15,D,L,71,190,2000-10-18,USA,https://assets.nhle.com/mugs/nhl/20262027/UTA/8481708.png
 8483472,Maveric,Lamoureux,Maveric Lamoureux,10,D,R,78,224,2004-01-13,CAN,https://assets.nhle.com/mugs/nhl/20262027/UTA/8483472.png
 8478507,John,Marino,John Marino,6,D,R,73,200,1997-05-21,USA,https://assets.nhle.com/mugs/nhl/20262027/UTA/8478507.png
