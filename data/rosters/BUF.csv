@@ -8,7 +8,6 @@ id,firstName,lastName,fullName,sweaterNumber,positionCode,shootsCatches,heightIn
 8481522,Peyton,Krebs,Peyton Krebs,19,C,L,72,191,2001-01-26,CAN,https://assets.nhle.com/mugs/nhl/20262027/BUF/8481522.png
 8483468,Jiri,Kulich,Jiri Kulich,20,C,L,73,195,2004-04-14,CZE,https://assets.nhle.com/mugs/nhl/20262027/BUF/8483468.png
 8479359,Beck,Malenstyn,Beck Malenstyn,29,L,L,75,209,1998-02-04,CAN,https://assets.nhle.com/mugs/nhl/20262027/BUF/8479359.png
-8480802,Ryan,McLeod,Ryan McLeod,71,C,L,75,198,1999-09-21,CAN,https://assets.nhle.com/mugs/nhl/20262027/BUF/8480802.png
 8480064,Josh,Norris,Josh Norris,9,C,L,74,196,1999-05-05,USA,https://assets.nhle.com/mugs/nhl/20262027/BUF/8480064.png
 8483500,Noah,Ostlund,Noah Ostlund,86,C,L,71,182,2004-03-11,SWE,https://assets.nhle.com/mugs/nhl/20262027/BUF/8483500.png
 8482097,Jack,Quinn,Jack Quinn,22,R,R,73,188,2001-09-19,CAN,https://assets.nhle.com/mugs/nhl/20262027/BUF/8482097.png
@@ -20,6 +19,7 @@ id,firstName,lastName,fullName,sweaterNumber,positionCode,shootsCatches,heightIn
 8484305,Zach,Metsa,Zach Metsa,73,D,R,69,201,1998-10-19,USA,https://assets.nhle.com/mugs/nhl/20262027/BUF/8484305.png
 8482671,Owen,Power,Owen Power,25,D,L,78,226,2002-11-22,CAN,https://assets.nhle.com/mugs/nhl/20262027/BUF/8482671.png
 8480807,Mattias,Samuelsson,Mattias Samuelsson,23,D,L,76,234,2000-03-14,USA,https://assets.nhle.com/mugs/nhl/20262027/BUF/8480807.png
+8482073,Braden,Schneider,Braden Schneider,,D,R,75,214,2001-09-20,CAN,https://assets.nhle.com/mugs/nhl/20262027/BUF/8482073.png
 8479982,Conor,Timmins,Conor Timmins,21,D,R,75,213,1998-09-18,CAN,https://assets.nhle.com/mugs/nhl/20262027/BUF/8479982.png
 8482803,Olen,Zellweger,Olen Zellweger,8,D,L,70,193,2003-09-10,CAN,https://assets.nhle.com/mugs/nhl/20262027/BUF/8482803.png
 8481551,Colten,Ellis,Colten Ellis,92,G,L,73,194,2000-10-05,CAN,https://assets.nhle.com/mugs/nhl/20262027/BUF/8481551.png
