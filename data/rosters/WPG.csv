@@ -11,7 +11,6 @@ id,firstName,lastName,fullName,sweaterNumber,positionCode,shootsCatches,heightIn
 8482765,Isak,Rosen,Isak Rosen,27,R,L,72,185,2003-03-15,SWE,https://assets.nhle.com/mugs/nhl/20262027/WPG/8482765.png
 8476460,Mark,Scheifele,Mark Scheifele,55,C,R,75,207,1993-03-15,CAN,https://assets.nhle.com/mugs/nhl/20262027/WPG/8476460.png
 8480014,Gabriel,Vilardi,Gabriel Vilardi,13,C,R,75,216,1999-08-16,CAN,https://assets.nhle.com/mugs/nhl/20262027/WPG/8480014.png
-8484242,Brayden,Yager,Brayden Yager,29,C,R,71,180,2005-01-03,CAN,https://assets.nhle.com/mugs/nhl/20262027/WPG/8484242.png
 8482459,Tyrel,Bauer,Tyrel Bauer,77,D,R,75,207,2002-03-23,CAN,https://assets.nhle.com/mugs/nhl/20262027/WPG/8482459.png
 8476331,Dylan,DeMelo,Dylan DeMelo,2,D,R,73,194,1993-05-01,CAN,https://assets.nhle.com/mugs/nhl/20262027/WPG/8476331.png
 8479983,Mario,Ferraro,Mario Ferraro,38,D,L,71,200,1998-09-17,CAN,https://assets.nhle.com/mugs/nhl/20262027/WPG/8479983.png
@@ -22,4 +21,5 @@ id,firstName,lastName,fullName,sweaterNumber,positionCode,shootsCatches,heightIn
 8480049,Dylan,Samberg,Dylan Samberg,54,D,L,76,216,1999-01-24,USA,https://assets.nhle.com/mugs/nhl/20262027/WPG/8480049.png
 8481567,Henry,Thrun,Henry Thrun,8,D,L,74,211,2001-03-12,USA,https://assets.nhle.com/mugs/nhl/20262027/WPG/8481567.png
 8482076,Nico,Daws,Nico Daws,35,G,L,76,205,2000-12-22,DEU,https://assets.nhle.com/mugs/nhl/20262027/WPG/8482076.png
+8483659,Isaac,Poulter,Isaac Poulter,30,G,L,74,174,2001-09-12,CAN,https://assets.nhle.com/mugs/nhl/20262027/WPG/8483659.png
 8479973,Stuart,Skinner,Stuart Skinner,74,G,L,76,215,1998-11-01,CAN,https://assets.nhle.com/mugs/nhl/20262027/WPG/8479973.png
